@@ -1,2 +1,7 @@
 # Présentation du projet
-AndroidSxp basé sur le protocole de libre échange [sxp](https://github.com/pja35/SXP), l'objectif de ce projet est d'assurer la portabilité de ce projet sur la plateform Android. 
+AndroidSXP est la version mobile pour Android du projet Secure eXchange Protocol ([SXP](https://github.com/pja35/SXP)). 
+Il permet le partage et l'échange d'items de manière sécurisée en utilisant un modèle de réseau peer-to-peer (P2P), le tout sur appareils Android.  
+
+Auteurs d'AndroidSXP : 
+* ALLAM Thomas
+* KATENDE KALOMBO
