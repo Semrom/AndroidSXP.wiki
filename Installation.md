@@ -18,7 +18,7 @@ Cliquer sur "Open an existing Android Studio project" et sélectionner, dans la 
   
 ![](http://img11.hostingpics.net/pics/200639openAS.png)  
   
-Le projet est maintenant installé dans Android Studio :    
+Cliquer ensuite sur OK et le projet est maintenant installé dans Android Studio :    
   
 ![](http://img11.hostingpics.net/pics/623542projetAS.png)  
   
