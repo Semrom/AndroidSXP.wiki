@@ -4,7 +4,7 @@ Nous vous conseillons de télécharger [Android Studio](https://developer.androi
   
 L'installation créera un dossier nommé "_**AndroidStudioProjects**_".
 
-# #2 Télécharger le git du projet
+# #2 Téléchargement le git du projet
 Télécharger dans le dossier "AndroidStudioProjects" (ou dans un autre dossier) le projet :   
   
 `git clone https://github.com/Semrom/AndroidSXP.git`  
