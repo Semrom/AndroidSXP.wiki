@@ -33,9 +33,6 @@ The communication between peers is done by **advertisements** or **messages**. W
     * **api.annotation**: interfaces for the annotations that are include in the elements.
 * **factories**: contains the factory for the peers.
 * **impl**: concrete implementations of the interfaces.
-    * **impl.avertisement**: concrete implementations of the different advertisements.
-    * **impl.jxta**: concrete implementations of the different network elements for JXTA protocoles.
-    * **impl.messages**: concrete implementation of the message iterface.
     * **peerdroid**: gestion des paires, noeuds, services avec la bibliothèque **[PeerDroid](https://code.google.com/archive/p/peerdroid/)**.
 * **utils**:
 
