@@ -1,17 +1,17 @@
 # Dossiers principaux
-*`app/manifests` : Informations essentielles de l'application  
+* `app/manifests` : Informations essentielles de l'application  
 
-*`app/java/com.sxp/androidsxp` : Interfaces graphiques principales  
+* `app/java/com.sxp/androidsxp` : Interfaces graphiques principales  
 
-*`app/java/com.sxp/core` : Modules récupérés du projet SXP (voir plus bas)  
+* `app/java/com.sxp/core` : Modules récupérés du projet SXP (voir plus bas)  
 
-*`app/java/com.sxp.androidsxp` : Fichiers de tests  
+* `app/java/com.sxp.androidsxp` : Fichiers de tests  
 
-*`app/java/libraries` : Librairie [PeerDroid](https://code.google.com/archive/p/peerdroid/) indispensable au fonctionnement d'AndroidSXP  
+* `app/java/libraries` : Librairie [PeerDroid](https://code.google.com/archive/p/peerdroid/) indispensable au fonctionnement d'AndroidSXP  
 
-*`app/assets/js` : Frontend (fichiers HTML, CSS et JavaScript)  
+* `app/assets/js` : Frontend (fichiers HTML, CSS et JavaScript)  
 
-*`app/res` : Dossiers dédiés à la programmation Android
+* `app/res` : Dossiers dédiés à la programmation Android
 
 Plus :   
 * `build.gradle` : Fichier de configuration pour Gradle
