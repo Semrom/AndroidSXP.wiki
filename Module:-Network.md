@@ -1,3 +1,5 @@
+-- Extrait du Wiki de SXP --
+
 ## Role
 
 The **network** module provides all the networking services. It serves to:
