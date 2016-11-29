@@ -29,7 +29,7 @@ Les modules "_network_" et "_rest_" contiennent 3 packages : _api_, _factory_ et
   
 ![](http://img11.hostingpics.net/pics/80738568747470733a2f2f646f63732e676f6f676c652e636f6d2f64726177696e67732f642f313969546c486c3950555f4f55593758693863597877344e3246367338386e537765616c42326a77495841412f7075623f773d39353826683d313936.png)  
   
-La librairie PeerDroid est utilisé dans le module "_network_", dédié au P2P :   
+La librairie PeerDroid est utilisé, entre autres, dans le module "_network_", dédié au P2P :   
  
 ![](http://img11.hostingpics.net/pics/221482Main.png)
   
