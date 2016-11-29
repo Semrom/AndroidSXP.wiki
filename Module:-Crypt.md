@@ -1,4 +1,6 @@
 
+-- Extrait du Wiki de SXP -- 
+
 ## Role
 
 The **crypt** module provides all the cryptographic primitives used across the project.
