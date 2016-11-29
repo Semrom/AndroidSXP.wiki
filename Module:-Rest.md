@@ -1,8 +1,8 @@
+-- Extrait du Wiki de SXP --
+
 REST (Representational State Transfer) is an architecture style based on HTTP. It uses HTTP verbs (GET, POST, PUT, DELETE, etc.) to interact with the client.
 
 ## Role
-
-See also [[CommandLine]].
 
 The **rest** module starts up a `RestServer` that listens to the requests of the **client** html5-based GUI.
  
