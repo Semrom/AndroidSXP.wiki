@@ -36,6 +36,7 @@ The communication between peers is done by **advertisements** or **messages**. W
     * **impl.avertisement**: concrete implementations of the different advertisements.
     * **impl.jxta**: concrete implementations of the different network elements for JXTA protocoles.
     * **impl.messages**: concrete implementation of the message iterface.
+* **peerdroid**: 
 * **utils**:
 
 
