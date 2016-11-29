@@ -30,7 +30,6 @@ The communication between peers is done by **advertisements** or **messages**. W
 ## Sub-packages
 
 * **api**: interfaces for the different network elements.
-    * **api.annotation**: interfaces for the annotations that are include in the elements.
 * **factories**: contains the factory for the peers.
 * **impl**: concrete implementations of the interfaces.
     * **peerdroid**: gestion des paires, noeuds, services avec la bibliothèque **[PeerDroid](https://code.google.com/archive/p/peerdroid/)**.
