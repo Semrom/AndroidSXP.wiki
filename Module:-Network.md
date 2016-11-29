@@ -13,7 +13,7 @@ The **network** module is used by `controller.manager.NetworkManagerDecorator` i
 ## Technology
 
 
-The **network** module is currently interfaced with **[JXTA](https://jxta.kenai.com/)** but has been designed to be interfaceable with any other p2p protocol ([PeerDroid](https://code.google.com/archive/p/peerdroid/) in this mobile version). **JXTA** technology is a set of open protocols that allow any connected device on the network (smart phones, tablets, pc...) to communicate and collaborate in a P2P manner. JXTA peers create a virtual network where any peer can interact with other peers and resources directly even when some of the peers and resources are behind firewalls and NATs or are on different network transports.
+The **network** module is currently interfaced with **[JXTA](https://jxta.kenai.com/)** but has been designed to be interfaceable with any other p2p protocol (**[PeerDroid](https://code.google.com/archive/p/peerdroid/)** in this mobile version). **JXTA** technology is a set of open protocols that allow any connected device on the network (smart phones, tablets, pc...) to communicate and collaborate in a P2P manner. JXTA peers create a virtual network where any peer can interact with other peers and resources directly even when some of the peers and resources are behind firewalls and NATs or are on different network transports.
 
 ## Overview and concepts
 
@@ -36,7 +36,7 @@ The communication between peers is done by **advertisements** or **messages**. W
     * **impl.avertisement**: concrete implementations of the different advertisements.
     * **impl.jxta**: concrete implementations of the different network elements for JXTA protocoles.
     * **impl.messages**: concrete implementation of the message iterface.
-* **peerdroid**: gestion des paires, noeuds, services avec la bibliothèque ([PeerDroid](https://code.google.com/archive/p/peerdroid/).
+    * **peerdroid**: gestion des paires, noeuds, services avec la bibliothèque **[PeerDroid](https://code.google.com/archive/p/peerdroid/)**.
 * **utils**:
 
 
