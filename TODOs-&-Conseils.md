@@ -1,6 +1,6 @@
 # Projet étudiant de Génie Logiciel
 ## TODOs
-* Trouver une alternative à la bibliothèque "_javax_" car inutilisable avec la structure de notre projet (actuellement on l'a juste enlevé pour éviter des erreurs de compilation.
+* Trouver une alternative à la bibliothèque "_javax_" car inutilisable avec la structure de notre projet (actuellement on l'a juste enlevé pour éviter des erreurs de compilation).
 * Permettre à des pairs d'échanger sur différents types de réseau :  
     * En local  
     * En Wi-Fi  
