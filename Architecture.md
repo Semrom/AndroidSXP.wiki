@@ -7,6 +7,8 @@
 
 * `app/java/com.sxp.androidsxp` : Fichiers de tests  
 
+* `app/java/correct/javax` : Classes écrites pour rendre '_javax_' muet
+
 * `app/java/libraries` : Librairie [PeerDroid](https://code.google.com/archive/p/peerdroid/) indispensable au fonctionnement d'AndroidSXP  
 
 * `app/assets/js` : Frontend (fichiers HTML, CSS et JavaScript)  
